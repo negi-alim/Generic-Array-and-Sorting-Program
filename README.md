@@ -6,13 +6,13 @@ The program supports four data types: `int`, `char`, `float`, and `string`. User
 
 ## Features
 
-- **Generic Array Class:** Use C++ templates to create an array class that supports multiple data types.
-- **Multiple Data Types:** Store and sort integers, characters, floating-point numbers, and strings.
-- **Add New Values:** Insert new elements into the array.
-- **Ascending Order Sorting:** Arrange stored elements in ascending order using a custom insertion-based algorithm.
-- **Display Stored Data:** View all elements currently stored in the array.
-- **Menu-Driven Interface:** Perform operations through a simple console menu.
-- **Dynamic Storage:** Use `std::vector` to manage the stored elements dynamically.
+- **Generic Array Class:** Uses C++ templates to create an array class that supports multiple data types.
+- **Multiple Data Types:** Stores and sorts integers, characters, floating-point numbers, and strings.
+- **Add New Values:** Inserts new elements into the array.
+- **Ascending Order Sorting:** Arranges stored elements in ascending order using a custom insertion-based algorithm.
+- **Display Stored Data:** Displays all elements currently stored in the array.
+- **Menu-Driven Interface:** Allows users to perform operations through a simple console menu.
+- **Dynamic Storage:** Uses `std::vector` to manage stored elements dynamically.
 
 ## Supported Data Types
 
@@ -29,10 +29,10 @@ The program first asks the user to select a data type. Based on the selection, i
 
 The user can then choose from the following operations:
 
-1. **Add a new value:** Read a value from the user and append it to the array.
-2. **Arrange data:** Sort the stored elements in ascending order.
-3. **Display stored data:** Print the current elements.
-4. **Exit:** Terminate the program.
+1. **Add a new value:** Reads a value from the user and appends it to the array.
+2. **Arrange data:** Sorts the stored elements in ascending order.
+3. **Display stored data:** Prints the current elements.
+4. **Exit:** Terminates the program.
 
 ### Sorting Algorithm
 
@@ -52,7 +52,7 @@ The `shiftLeft()` function handles the insertion process by resizing the tempora
 
 For an input containing \(n\) elements:
 
-- **Time Complexity:** \(O(n^2)\) in the worst case, due to the comparisons and element shifting during insertion.
+- **Time Complexity:** \(O(n^2)\) in the worst case, due to comparisons and element shifting during insertion.
 - **Auxiliary Space Complexity:** \(O(n)\), because a temporary vector is used during sorting.
 
 ## Requirements
@@ -67,7 +67,7 @@ For an input containing \(n\) elements:
 ## How to Run
 
 1. Clone or download this repository.
-2. Open the source file in a C++ IDE or editor.
+2. Open `Generic-Sorting-Container.cpp` in a C++ IDE or editor.
 3. Compile the program using a C++ compiler.
 4. Run the executable.
 5. Select the desired data type and use the menu to manage and sort values.
@@ -75,19 +75,19 @@ For an input containing \(n\) elements:
 ### Compile Using g++
 
 ```bash
-g++ -std=c++11 main.cpp -o ArraySorting
+g++ -std=c++11 Generic-Sorting-Container.cpp -o GenericSorting
 ```
 
 ### Run
 
 ```bash
-./ArraySorting
+./GenericSorting
 ```
 
 On Windows, run:
 
 ```bash
-ArraySorting.exe
+GenericSorting.exe
 ```
 
 ## Example Usage
@@ -148,7 +148,7 @@ This project demonstrates the use of several C++ programming concepts:
 - Sorting is performed only when the user selects the arrange option.
 - Elements are arranged in ascending order.
 - The program supports types that provide the comparison operators required by the sorting implementation.
-- The array is managed using `std::vector`, so its size can grow dynamically as new values are added.
+- The array is managed using `std::vector`, allowing its size to grow dynamically as new values are added.
 
 ## Author
 
